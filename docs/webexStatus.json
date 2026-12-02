@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T05:57:21.882Z",
+  "updatedAt": "2026-12-02T01:13:28.099Z",
   "data": {
     "openIncidents": [
       {
-        "desc": ""
+        "desc": "Webex Calling Service Maintenance: December 01, 2026"
       }
     ],
     "services": [
@@ -104,6 +104,6 @@
         "statusClass": "status-operational"
       }
     ],
-    "timestamp": "2026-12-01T05:57:19.030Z"
+    "timestamp": "2026-12-02T01:13:24.983Z"
   }
 }
