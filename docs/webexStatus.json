@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T10:04:36.325Z",
+  "updatedAt": "2026-12-31T17:52:05.473Z",
   "data": {
     "openIncidents": [
       {
-        "desc": "Gateway and Solutions: Users are experiencing call join failures when using Webex video devices to join Microsoft Teams meetings"
+        "desc": ""
       }
     ],
     "services": [
@@ -81,9 +81,9 @@
       },
       {
         "name": "Gateway and Solutions",
-        "status": "Degraded Performance",
+        "status": "Operational",
         "nivel": 1,
-        "statusClass": "status-degraded"
+        "statusClass": "status-operational"
       },
       {
         "name": "Webex Contact Center Enterprise",
@@ -104,6 +104,6 @@
         "statusClass": "status-operational"
       }
     ],
-    "timestamp": "2026-12-31T10:04:32.560Z"
+    "timestamp": "2026-12-31T17:52:02.645Z"
   }
 }
