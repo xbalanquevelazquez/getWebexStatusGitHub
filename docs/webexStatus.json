@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:51:18.418Z",
+  "updatedAt": "2027-01-02T07:24:30.158Z",
   "data": {
     "openIncidents": [
       {
@@ -104,6 +104,6 @@
         "statusClass": "status-operational"
       }
     ],
-    "timestamp": "2027-01-02T00:51:15.724Z"
+    "timestamp": "2027-01-02T07:24:28.043Z"
   }
 }
